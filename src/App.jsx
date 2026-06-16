@@ -1,26 +1,31 @@
+import { Routes, Route } from "react-router-dom";
+
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Stats from "./components/Stats";
-import Courses from "./components/Courses";
-import WhyChooseUs from "./components/WhyChooseUs";
-import Placements from "./components/Placements";
-import Gallery from "./components/Gallery";
-import Testimonials from "./components/Testimonials";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import WhatsappButton from "./components/WhatsappButton";
+
+import Home from "./pages/Home";
+import About from "./pages/About";
+import CoursesPage from "./pages/CoursesPage";
+import PlacementsPage from "./pages/PlacementsPage";
+import GalleryPage from "./pages/GalleryPage";
+import ContactPage from "./pages/ContactPage";
 
 function App() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <Stats />
-      <Courses />
-      <WhyChooseUs />
-      <Placements />
-      <Gallery />
-      <Testimonials />
-      <Contact />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/courses" element={<CoursesPage />} />
+        <Route path="/placements" element={<PlacementsPage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+      </Routes>
+
+      <WhatsappButton />
       <Footer />
     </>
   );
