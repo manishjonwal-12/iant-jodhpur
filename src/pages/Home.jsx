@@ -5,11 +5,13 @@ import WhyChooseUs from "../components/WhyChooseUs";
 import Placements from "../components/Placements";
 import Gallery from "../components/Gallery";
 import Testimonials from "../components/Testimonials";
+import TrustedCompanies from "../components/TrustedCompanies";
 
 function Home() {
   return (
     <>
       <Hero />
+      <TrustedCompanies />
       <Stats />
       <Courses />
       <WhyChooseUs />

@@ -1,68 +1,123 @@
+
+import { Link } from "react-router-dom";
+
 function Hero() {
   return (
-    <section
-      className="relative min-h-screen flex items-center justify-center text-white"
-      style={{
-        backgroundImage: "url('/Images/hero-bg.jpg')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-      }}
-    >
-      {/* Dark Overlay */}
-      <div className="absolute inset-0 bg-black/60"></div>
+    <section className="bg-gradient-to-r from-[#0f172a] via-[#1e40af] to-[#2563eb] text-white overflow-hidden">
 
-      {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 text-center">
+      <div className="max-w-7xl mx-auto px-6 py-20">
 
-        <h1 className="text-5xl md:text-7xl font-bold mb-6">
-          Build Your Future With IT Skills
-        </h1>
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
 
-        <p className="text-lg md:text-2xl max-w-3xl mx-auto mb-10">
-          Learn Full Stack Development, Data Science,
-          Cyber Security, Artificial Intelligence and
-          become industry ready with placement support.
-        </p>
+          {/* Left Side */}
+          <div>
 
-        <div className="flex flex-col md:flex-row gap-4 justify-center mb-12">
-          <button className="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-lg text-lg font-semibold">
-            Apply Now
-          </button>
+            <span className="inline-block bg-blue-500/20 border border-blue-300 px-5 py-2 rounded-full text-blue-100 font-medium">
+              🚀 India's Trusted IT Training Institute
+            </span>
 
-          <button className="border border-white hover:bg-white hover:text-black px-8 py-4 rounded-lg text-lg font-semibold">
-            Call Now
-          </button>
-        </div>
+            <h1 className="text-5xl lg:text-7xl font-extrabold leading-tight mt-6">
+              Build Your Future
+              <br />
+              <span className="text-cyan-300">
+                With IT Skills
+              </span>
+            </h1>
 
-        {/* Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <p className="text-lg text-gray-200 mt-8 leading-8 max-w-xl">
+              Learn Full Stack Development, Data Science,
+              Artificial Intelligence, Cyber Security,
+              Python Programming and become industry ready
+              with practical training and placement support.
+            </p>
 
-          <div className="bg-white/10 backdrop-blur-md rounded-xl p-6">
-            <h2 className="text-4xl font-bold text-blue-400">
-              5000+
-            </h2>
-            <p>Students Trained</p>
+            <div className="flex flex-wrap gap-4 mt-10">
+
+              <Link
+                to="/contact"
+                className="bg-white text-blue-700 px-8 py-4 rounded-xl font-bold hover:scale-105 transition duration-300"
+              >
+                Apply Now
+              </Link>
+
+              <a
+                href="tel:+918233737609"
+                className="border border-white px-8 py-4 rounded-xl hover:bg-white hover:text-blue-700 transition duration-300"
+              >
+                Call Now
+              </a>
+
+            </div>
+
+            {/* Quick Features */}
+
+            <div className="grid grid-cols-2 gap-4 mt-12">
+
+              <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+                <h3 className="text-2xl font-bold">
+                  🎓 5000+
+                </h3>
+
+                <p className="text-gray-300 mt-2">
+                  Students Trained
+                </p>
+              </div>
+
+              <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+                <h3 className="text-2xl font-bold">
+                  💼 95%
+                </h3>
+
+                <p className="text-gray-300 mt-2">
+                  Placement Support
+                </p>
+              </div>
+
+              <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+                <h3 className="text-2xl font-bold">
+                  🏢 100+
+                </h3>
+
+                <p className="text-gray-300 mt-2">
+                  Hiring Partners
+                </p>
+              </div>
+
+              <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-5 border border-white/20">
+                <h3 className="text-2xl font-bold">
+                  ⭐ 4.9
+                </h3>
+
+                <p className="text-gray-300 mt-2">
+                  Student Rating
+                </p>
+              </div>
+
+            </div>
+
           </div>
 
-          <div className="bg-white/10 backdrop-blur-md rounded-xl p-6">
-            <h2 className="text-4xl font-bold text-blue-400">
-              95%
-            </h2>
-            <p>Placement Assistance</p>
-          </div>
+          {/* Right Side */}
 
-          <div className="bg-white/10 backdrop-blur-md rounded-xl p-6">
-            <h2 className="text-4xl font-bold text-blue-400">
-              100+
-            </h2>
-            <p>Hiring Partners</p>
+          <div className="relative">
+
+            <div className="absolute -top-6 -left-6 w-full h-full bg-cyan-400 rounded-3xl blur-3xl opacity-30"></div>
+
+            <img
+              src="/Images/hero-bg.jpeg"
+              alt="IANT Jodhpur"
+              className="relative rounded-3xl shadow-2xl border-4 border-white"
+            />
+
           </div>
 
         </div>
 
       </div>
+
     </section>
   );
 }
 
 export default Hero;
+
